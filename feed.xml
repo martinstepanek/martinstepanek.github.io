@@ -14,7 +14,7 @@
     <guid isPermaLink="true">https://martinstepanek.github.io/cloud-rendered-video-editor-for-agents/</guid>
     <dc:creator>Martin Štěpánek</dc:creator>
     <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
-    <description>In November we launched Timeline at Maxfusion AI. Our goal was to build the best video editor for agents. Agents build and change the video.</description>
+    <description>Our goal was to build the best video editor for agents. Agents build and change the video. A person directs them, edits by hand and leaves comments.</description>
     <content:encoded><![CDATA[<p>In November we launched Timeline at Maxfusion AI. Our goal was to build the best video editor for agents. Agents build and change the video. A person directs them, edits by hand and leaves comments.</p>
 <figure><img src="https://martinstepanek.github.io/images/cloud-rendered-video-editor-for-agents/editor-1360.webp" width="2000" height="1154" alt="The Timeline editor: the agent&#x27;s chat on the left, the preview in the middle, and the tracks with video, images, shapes and sound below" loading="lazy" decoding="async" /></figure>
 <p>We built it in the cloud so that autonomous agents running in the cloud can use it. An agent like that has no browser. It can't drag a clip, watch the preview or listen to the sound. So everything a video editor normally does in the browser has to work in the cloud too: the edits, the rendering, and looking at the result. And the person in the browser has to see exactly the same video as the agent.</p>
