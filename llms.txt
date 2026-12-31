@@ -6,6 +6,7 @@ Martin Štěpánek is on X as @st3pan3k (https://x.com/st3pan3k) and on LinkedIn
 
 ## Articles
 
+- [How we built the best cloud-rendered video editor for agents](https://martinstepanek.github.io/cloud-rendered-video-editor-for-agents/index.html.md): In November we launched Timeline at Maxfusion AI. Our goal was to build the best video editor for agents. Agents build and change the video.
 - [Onboard your agent like a new developer. How we wrote our CLAUDE.md](https://martinstepanek.github.io/onboard-your-agent-like-a-new-developer/index.html.md): Don't copy someone else's CLAUDE.md. It was written for their codebase and their team. Your codebase looks different and your team works differently, so your agent has to work differently too.
 - [Make the wrong code impossible. How we set up our codebase for agents](https://martinstepanek.github.io/make-the-wrong-code-impossible/index.html.md): Your agent copies your codebase. Give him a mess, and he will write more mess. Give him a clear pattern, and he will follow it.
 - [Start small, then let go. How to learn to trust AI agents](https://martinstepanek.github.io/start-small-then-let-go/index.html.md): The code does not have to be perfect. It never was.
