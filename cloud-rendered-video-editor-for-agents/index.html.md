@@ -133,5 +133,5 @@ Do you also adapt your tools for agents?
 
 ---
 
-Discuss: Medium https://levelup.gitconnected.com/how-we-built-the-best-cloud-rendered-video-editor-for-agents-c814b5110526
+Discuss: X https://x.com/st3pan3k/status/2139297872298340737 · LinkedIn https://www.linkedin.com/pulse/how-we-built-best-cloud-rendered-video-editor-agents-martin-%C5%A1t%C4%9Bp%C3%A1nek-fsrgf · Medium https://levelup.gitconnected.com/how-we-built-the-best-cloud-rendered-video-editor-for-agents-c814b5110526
 Follow Martin Štěpánek: X https://x.com/st3pan3k · LinkedIn https://www.linkedin.com/in/martin-st3pan3k
